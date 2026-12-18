@@ -25,7 +25,7 @@
     "@hotwired/turbo": "^8.0.23",
     "alpinejs": "^3.17.6",
     "echarts": "^6.0.0",
-    "highlight.js": "^11.11.1",
+    "highlight.js": "^11.13.0",
     "lightpickr": "*",
     "moment": "^2.31.0",
     "notyf": "^3.10.0"
