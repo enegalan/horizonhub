@@ -7,7 +7,7 @@
         <script type="application/json" id="metrics-chart-data">@json($metricsChartData ?? [])</script>
 
         <div class="card mb-6 overflow-hidden">
-            <div class="border-b border-border bg-muted/15 px-5 py-4 sm:px-6">
+            <div class="bg-muted/15 px-5 py-4 sm:px-6">
                 <form method="GET" action="{{ route('horizon.metrics') }}" class="flex flex-wrap items-end gap-3" data-turbo-frame="_top" data-service-tag-filter="1">
                     <x-service-tag-filter
                         :all-tags="$allTags ?? []"
