@@ -15,7 +15,7 @@
     "axios": "^1.22.0",
     "concurrently": "^10.1.0",
     "eslint": "^10.17.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "laravel-vite-plugin": "^3.2.1",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
